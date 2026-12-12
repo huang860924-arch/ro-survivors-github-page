@@ -274,6 +274,7 @@
     "job_blacksmith": "icons/job_blacksmith.png",
     "job_hunter": "icons/job_hunter.png",
     "job_assassin": "icons/job_assassin.png",
+    "job_guillotine_cross": "icons/job_assassin.png",
     "job_crusader": "icons/job_crusader.png",
     "job_monk": "icons/job_monk.png",
     "job_sage": "icons/job_sage.png",
@@ -2438,6 +2439,16 @@
         }
       },
       "assassin": {
+        "m": {
+          "json": "parts/body_assassin_m.json",
+          "palettes": 4
+        },
+        "f": {
+          "json": "parts/body_assassin_f.json",
+          "palettes": 4
+        }
+      },
+      "guillotine_cross": {
         "m": {
           "json": "parts/body_assassin_m.json",
           "palettes": 4
